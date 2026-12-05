@@ -79,6 +79,7 @@ h1 small{display:block;font-size:14px;font-weight:700;color:var(--ai);margin-bot
     <h2>出題モード</h2>
     <div class="modes">
       <button class="mode main" data-mode="mock"><b>ミニ模試 20問</b><span>本番の配点比率どおりに抽出</span></button>
+      <button class="mode" data-mode="full"><b>本番サイズ 60問</b><span>本番と同じ問題数・配点比率</span></button>
       <button class="mode" data-mode="rand"><b>ランダム10問</b><span>全範囲からサクッと</span></button>
       <button class="mode" data-mode="weak"><b>苦手だけ</b><span id="weakN">前回まちがえた問題</span></button>
       <button class="mode" data-mode="new"><b>未回答から</b><span id="newN">まだ解いていない問題</span></button>
@@ -194,14 +195,14 @@ function pick(mode,sec){
   if(mode==="new")return shuf(Q.filter(q=>!st[q[0]])).slice(0,10);
   if(mode==="retry")return shuf(run.list.filter((q,i)=>!run.res[i]));
   // ミニ模試：配点比率 25/30/10/30/5 → 20問
-  const plan={k:5,j:6,n:2,c:6,s:1};
+  const plan=mode==="full"?{k:15,j:18,n:6,c:18,s:3}:{k:5,j:6,n:2,c:6,s:1};
   return shuf(Object.entries(plan).flatMap(([s,n])=>shuf(bySec(s)).slice(0,n)));
 }
 
 function start(mode,sec){
   const list=pick(mode,sec);
   if(!list.length){$("meta").textContent=mode==="weak"?"苦手な問題はまだありません":"出題できる問題がありません";return}
-  run={mode,sec,list,i:0,res:[],label:mode==="sec"?SEC[sec]:{mock:"ミニ模試",rand:"ランダム",weak:"苦手だけ",new:"未回答から",retry:"まちがえた問題"}[mode]};
+  run={mode,sec,list,i:0,res:[],label:mode==="sec"?SEC[sec]:{mock:"ミニ模試",full:"本番サイズ",rand:"ランダム",weak:"苦手だけ",new:"未回答から",retry:"まちがえた問題"}[mode]};
   show("quiz");ask();
 }
 

@@ -2,7 +2,7 @@
 // - 自前のファイル：ネット優先、つながらなければ保存した版を使う（更新がすぐ反映される）
 // - CDN（MapLibre・フォント）：保存した版を優先
 // - 地図タイル：保存した版を優先し、上限を超えたら古いものから消す
-const VERSION = 'v2';
+const VERSION = 'v3';
 const SHELL = `shell-${VERSION}`;
 const LIBS = `libs-${VERSION}`;
 const TILES = 'tiles';
