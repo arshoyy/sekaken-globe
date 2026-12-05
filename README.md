@@ -4,6 +4,7 @@
 公開：https://arshoyy.github.io/sekaken-globe/
 
 - **地球儀**（`index.html`）：3級の遺産にはカードに日本語の「ひとことで言うと」（`data/ja-notes.csv`）が出る。`#site-<UNESCO ID>` で特定の遺産を開ける。
+- **スマホアプリ（PWA）**：Safari／Chromeで開いて「ホーム画面に追加」。`sw.js` がアプリ本体・遺産データ・見た地図をオフライン用に保存する。アプリのファイルを変えたら `sw.js` の `VERSION` を上げる。
 - **ドリル**（`drill.html`）：3級の4択112問。ミニ模試（本番の配点比率どおり）・分野別・苦手だけ・未回答から。解説の「地球儀で場所を見る」から該当の遺産へ飛ぶ。記録はブラウザの localStorage。
 
 ## 動かし方
