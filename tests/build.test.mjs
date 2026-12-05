@@ -1,1 +1,60 @@
-Ly8gbm9kZSAtLXRlc3QgdGVzdHMvICDigKYg44OH44O844K/55Sf5oiQ44Gu44OG44K544OI77yI44Kq44OV44Op44Kk44Oz44Gu6KaL5pys44OH44O844K/44Gn77yJCmltcG9ydCB7IHRlc3QgfSBmcm9tICdub2RlOnRlc3QnOwppbXBvcnQgYXNzZXJ0IGZyb20gJ25vZGU6YXNzZXJ0L3N0cmljdCc7CmltcG9ydCB7IGV4ZWNGaWxlU3luYyB9IGZyb20gJ25vZGU6Y2hpbGRfcHJvY2Vzcyc7CmltcG9ydCB7IG1rZHRlbXBTeW5jLCByZWFkRmlsZVN5bmMgfSBmcm9tICdub2RlOmZzJzsKaW1wb3J0IHsgdG1wZGlyIH0gZnJvbSAnbm9kZTpvcyc7CmltcG9ydCB7IGpvaW4sIGRpcm5hbWUgfSBmcm9tICdub2RlOnBhdGgnOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAnbm9kZTp1cmwnOwppbXBvcnQgeyBiYXNlSWQsIGlzRGFuZ2VyLCBodG1sVG9UZXh0LCBlc3RpbWF0ZUdyYWRlRmxhZ3MsIHBhcnNlV2t0UG9pbnQgfSBmcm9tICcuLi9zY3JpcHRzL2xpYi5tanMnOwoKY29uc3QgUk9PVCA9IGpvaW4oZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpLCAnLi4nKTsKCnRlc3QoJ0lEIOOBruS4uOOCgScsICgpID0+IHsKICBhc3NlcnQuZXF1YWwoYmFzZUlkKCczMjAtMDA2JyksICczMjAnKTsKICBhc3NlcnQuZXF1YWwoYmFzZUlkKCcyMDhiaXMnKSwgJzIwOCcpOwogIGFzc2VydC5lcXVhbChiYXNlSWQoJ2FiYycpLCBudWxsKTsKfSk7Cgp0ZXN0KCfljbHmqZ/jg7vmpoLopoHjg7vluqfmqJknLCAoKSA9PiB7CiAgYXNzZXJ0LmVxdWFsKGlzRGFuZ2VyKCdZJyksIHRydWUpOwogIGFzc2VydC5lcXVhbChpc0RhbmdlcignMjAxNi0nKSwgdHJ1ZSk7CiAgYXNzZXJ0LmVxdWFsKGlzRGFuZ2VyKCcxOTk0LTIwMDEnKSwgZmFsc2UpOwogIGFzc2VydC5lcXVhbChpc0RhbmdlcignJyksIGZhbHNlKTsKICBhc3NlcnQuZXF1YWwoaHRtbFRvVGV4dCgnPHA+YSAmYW1wOyBiPC9wPjxzY3JpcHQ+eDwvc2NyaXB0PicpLCAnYSAmIGJcbngnKTsKICBhc3NlcnQuZGVlcEVxdWFsKHBhcnNlV2t0UG9pbnQoJ1BvaW50KDEzOS43IDM1LjYpJyksIFsxMzkuNywgMzUuNl0pOwp9KTsKCnRlc3QoJ+e0muOBruaOqOWumuOBr+aXpeacrOOCkuWFqOe0muODu+S4lueVjOOCkuiRl+WQjeW6pumghicsICgpID0+IHsKICBjb25zdCBzaXRlcyA9IFsKICAgIHsgaWQ6ICcxJywgaXNKYXBhbjogdHJ1ZSwgcG9wdWxhcml0eTogMCB9LAogICAgLi4uQXJyYXkuZnJvbSh7IGxlbmd0aDogODAwIH0sIChfLCBpKSA9PiAoeyBpZDogU3RyaW5nKGkgKyAyKSwgaXNKYXBhbjogZmFsc2UsIHBvcHVsYXJpdHk6IDEwMDAgLSBpIH0pKSwKICBdOwogIGNvbnN0IGYgPSBlc3RpbWF0ZUdyYWRlRmxhZ3Moc2l0ZXMpOwogIGFzc2VydC5lcXVhbChmWzBdLmluXzEwMCwgMSk7CiAgYXNzZXJ0LmVxdWFsKGYuZmlsdGVyKChyKSA9PiByLmluXzEwMCAmJiByLnNvdXJjZSA9PT0gJ2VzdGltYXRlZCcpLmxlbmd0aCwgMTAwKTsKICBhc3NlcnQuZXF1YWwoZi5maWx0ZXIoKHIpID0+IHIuaW5fMzAwICYmIHIuc291cmNlID09PSAnZXN0aW1hdGVkJykubGVuZ3RoLCAzMDApOwogIGFzc2VydC5lcXVhbChmLmZpbHRlcigocikgPT4gci5pbl83MDAgJiYgci5zb3VyY2UgPT09ICdlc3RpbWF0ZWQnKS5sZW5ndGgsIDcwMCk7Cn0pOwoKdGVzdCgn6KaL5pys44OH44O844K/44GL44KJIEdlb0pTT04g44KS5L2c44KLJywgKCkgPT4gewogIGNvbnN0IG91dCA9IG1rZHRlbXBTeW5jKGpvaW4odG1wZGlyKCksICdnbG9iZS0nKSk7CiAgZXhlY0ZpbGVTeW5jKHByb2Nlc3MuZXhlY1BhdGgsIFtqb2luKFJPT1QsICdzY3JpcHRzL2J1aWxkLWRhdGEubWpzJyksICctLW9mZmxpbmUnLCBqb2luKFJPT1QsICd0ZXN0cy9maXh0dXJlcycpLCAnLS1vdXQnLCBvdXRdKTsKICBjb25zdCBnID0gSlNPTi5wYXJzZShyZWFkRmlsZVN5bmMoam9pbihvdXQsICdzaXRlcy5nZW9qc29uJyksICd1dGY4JykpOwogIGNvbnN0IHJlcCA9IEpTT04ucGFyc2UocmVhZEZpbGVTeW5jKGpvaW4ob3V0LCAnYnVpbGQtcmVwb3J0Lmpzb24nKSwgJ3V0ZjgnKSk7CiAgY29uc3QgYnkgPSBPYmplY3QuZnJvbUVudHJpZXMoZy5mZWF0dXJlcy5tYXAoKGYpID0+IFtmLnByb3BlcnRpZXMuaWQsIGYucHJvcGVydGllc10pKTsKICBhc3NlcnQuZXF1YWwoZy5mZWF0dXJlcy5sZW5ndGgsIDUpOwogIGFzc2VydC5lcXVhbChieVsnNjYwJ10uamEsICfms5Xpmoblr7rlnLDln5/jga7ku4/mlZnlu7rpgKDniaknKTsgICAgICAgICAgIC8vIOWFrOW8j+WSjOWQjeOBjCBXaWtpZGF0YSDjgojjgorlhKrlhYgKICBhc3NlcnQuZXF1YWwoYnlbJzY2MCddLmphX29mZmljaWFsLCB0cnVlKTsKICBhc3NlcnQubWF0Y2goYnlbJzY2MCddLmltZywgL0hvcnl1LWppX0Vhc3RcLmpwZy8pOwogIGFzc2VydC5lcXVhbChieVsnNjYwJ10uZGVzYywgJ1RoZXJlIGFyZSBhcm91bmQgNDggQnVkZGhpc3QgbW9udW1lbnRzICYgbW9yZS4nKTsKICBhc3NlcnQuZXF1YWwoYnlbJzEzMjEnXS5qYXBhbiwgdHJ1ZSk7ICAgICAgICAgICAgICAgICAgICAgICAgIC8vIOi2iuWig+OBp+OCguaXpeacrOOCkuWQq+OCgeOBsOaXpeacrOOBrumBuueUowogIGFzc2VydC5lcXVhbChieVsnMTMyMSddLmRlc2MuaW5jbHVkZXMoJzwnKSwgZmFsc2UpOwogIGFzc2VydC5lcXVhbChieVsnMjAwJ10uZGFuZ2VyLCB0cnVlKTsKICBhc3NlcnQuZXF1YWwoYnlbJzIwMCddLmphLCBudWxsKTsgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIOani+aIkOizh+eUo+OBruWQjeWJjeOBr+S9v+OCj+OBquOBhAogIGFzc2VydC5lcXVhbChieVsnMjc0J10uY2F0LCAnTScpOwogIGFzc2VydC5lcXVhbChieVsnMjc0J10uc3RhdGVzX2phLCAn44Oa44Or44O8Jyk7CiAgYXNzZXJ0LmRlZXBFcXVhbChnLmZlYXR1cmVzLmZpbmQoKGYpID0+IGYuaWQgPT09IDk5OSkuZ2VvbWV0cnkuY29vcmRpbmF0ZXMsIFsxMC41LCAyMC4yNV0pOyAvLyBXaWtpZGF0YSDluqfmqJnjgafoo5zlrowKICBhc3NlcnQuZXF1YWwocmVwLmphcGFuX2NvdW50LCAyKTsKICBhc3NlcnQuZXF1YWwoYnlbJzY2MCddLmluXzEwMCwgMSk7Cn0pOwo=
+// node --test tests/  … データ生成のテスト（オフラインの見本データで）
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { mkdtempSync, readFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { baseId, isDanger, htmlToText, estimateGradeFlags, parseWktPoint } from '../scripts/lib.mjs';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+
+test('ID の丸め', () => {
+  assert.equal(baseId('320-006'), '320');
+  assert.equal(baseId('208bis'), '208');
+  assert.equal(baseId('abc'), null);
+});
+
+test('危機・概要・座標', () => {
+  assert.equal(isDanger('Y'), true);
+  assert.equal(isDanger('2016-'), true);
+  assert.equal(isDanger('1994-2001'), false);
+  assert.equal(isDanger(''), false);
+  assert.equal(htmlToText('<p>a &amp; b</p><script>x</script>'), 'a & b\nx');
+  assert.deepEqual(parseWktPoint('Point(139.7 35.6)'), [139.7, 35.6]);
+});
+
+test('級の推定は日本を全級・世界を著名度順', () => {
+  const sites = [
+    { id: '1', isJapan: true, popularity: 0 },
+    ...Array.from({ length: 800 }, (_, i) => ({ id: String(i + 2), isJapan: false, popularity: 1000 - i })),
+  ];
+  const f = estimateGradeFlags(sites);
+  assert.equal(f[0].in_100, 1);
+  assert.equal(f.filter((r) => r.in_100 && r.source === 'estimated').length, 100);
+  assert.equal(f.filter((r) => r.in_300 && r.source === 'estimated').length, 300);
+  assert.equal(f.filter((r) => r.in_700 && r.source === 'estimated').length, 700);
+});
+
+test('見本データから GeoJSON を作る', () => {
+  const out = mkdtempSync(join(tmpdir(), 'globe-'));
+  execFileSync(process.execPath, [join(ROOT, 'scripts/build-data.mjs'), '--offline', join(ROOT, 'tests/fixtures'), '--out', out]);
+  const g = JSON.parse(readFileSync(join(out, 'sites.geojson'), 'utf8'));
+  const rep = JSON.parse(readFileSync(join(out, 'build-report.json'), 'utf8'));
+  const by = Object.fromEntries(g.features.map((f) => [f.properties.id, f.properties]));
+  assert.equal(g.features.length, 5);
+  assert.equal(by['660'].ja, '法隆寺地域の仏教建造物');           // 公式和名が Wikidata より優先
+  assert.equal(by['660'].ja_official, true);
+  assert.match(by['660'].img, /Horyu-ji_East\.jpg/);
+  assert.equal(by['660'].desc, 'There are around 48 Buddhist monuments & more.');
+  assert.equal(by['1321'].japan, true);                         // 越境でも日本を含めば日本の遺産
+  assert.equal(by['1321'].desc.includes('<'), false);
+  assert.equal(by['200'].danger, true);
+  assert.equal(by['200'].ja, null);                             // 構成資産の名前は使わない
+  assert.equal(by['274'].cat, 'M');
+  assert.equal(by['274'].states_ja, 'ペルー');
+  assert.deepEqual(g.features.find((f) => f.id === 999).geometry.coordinates, [10.5, 20.25]); // Wikidata 座標で補完
+  assert.equal(rep.japan_count, 2);
+  assert.equal(by['660'].in_100, 1);
+});

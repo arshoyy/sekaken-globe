@@ -1,1 +1,204 @@
-ewogICJnZW5lcmF0ZWRfYXQiOiAiMjAyNi0xMi0wNFQxNjo1ODowMS4wNjlaIiwKICAic291cmNlcyI6IHsKICAgICJ1bmVzY28iOiAiaHR0cHM6Ly93aGMudW5lc2NvLm9yZy9lbi9saXN0L3htbCIsCiAgICAid2lraWRhdGEiOiAiaHR0cHM6Ly9xdWVyeS53aWtpZGF0YS5vcmcvc3BhcnFsIgogIH0sCiAgInRvdGFsIjogMTI3MywKICAiYnlfY2F0ZWdvcnkiOiB7CiAgICAiQyI6IDk5MSwKICAgICJOIjogMjQwLAogICAgIk0iOiA0MgogIH0sCiAgImRhbmdlciI6IDU0LAogICJ3aXRoX2phIjogODk3LAogICJ3aXRoX2ltYWdlIjogMTEyOCwKICAiZ3JhZGUiOiB7CiAgICAiaW5fMTAwIjogMTI3LAogICAgImluXzMwMCI6IDMyNywKICAgICJpbl83MDAiOiA3MjcKICB9LAogICJncmFkZV9zb3VyY2UiOiAiZXN0aW1hdGVkIiwKICAiamFwYW5fY291bnQiOiAyNywKICAiamFwYW5fdW5tYXRjaGVkX29mZmljaWFsX25hbWUiOiBbXSwKICAiamFwYW4iOiBbCiAgICB7CiAgICAgICJpZCI6ICIxMzIxIiwKICAgICAgImVuIjogIlRoZSBBcmNoaXRlY3R1cmFsIFdvcmsgb2YgTGUgQ29yYnVzaWVyLCBhbiBPdXRzdGFuZGluZyBDb250cmlidXRpb24gdG8gdGhlIE1vZGVybiBNb3ZlbWVudCIsCiAgICAgICJqYSI6ICLjg6vjg7vjgrPjg6vjg5Pjg6Xjgrjjgqjjga7lu7rnr4nkvZzlk4HigJXov5Hku6Plu7rnr4npgYvli5Xjgbjjga7poZXokZfjgarosqLnjK7igJUiLAogICAgICAieWVhciI6ICIyMDE2IgogICAgfSwKICAgIHsKICAgICAgImlkIjogIjY2MCIsCiAgICAgICJlbiI6ICJCdWRkaGlzdCBNb251bWVudHMgaW4gdGhlIEhvcnl1LWppIEFyZWEiLAogICAgICAiamEiOiAi5rOV6ZqG5a+65Zyw5Z+f44Gu5LuP5pWZ5bu66YCg54mpIiwKICAgICAgInllYXIiOiAiMTk5MyIKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICI2NjEiLAogICAgICAiZW4iOiAiSGltZWppLWpvIiwKICAgICAgImphIjogIuWnq+i3r+WfjiIsCiAgICAgICJ5ZWFyIjogIjE5OTMiCiAgICB9LAogICAgewogICAgICAiaWQiOiAiNjYyIiwKICAgICAgImVuIjogIllha3VzaGltYSIsCiAgICAgICJqYSI6ICLlsYvkuYXls7YiLAogICAgICAieWVhciI6ICIxOTkzIgogICAgfSwKICAgIHsKICAgICAgImlkIjogIjY2MyIsCiAgICAgICJlbiI6ICJTaGlyYWthbWktU2FuY2hpIiwKICAgICAgImphIjogIueZveelnuWxseWcsCIsCiAgICAgICJ5ZWFyIjogIjE5OTMiCiAgICB9LAogICAgewogICAgICAiaWQiOiAiNjg4IiwKICAgICAgImVuIjogIkhpc3RvcmljIE1vbnVtZW50cyBvZiBBbmNpZW50IEt5b3RvIChLeW90bywgVWppIGFuZCBPdHN1IENpdGllcykiLAogICAgICAiamEiOiAi5Y+k6YO95Lqs6YO944Gu5paH5YyW6LKh77yI5Lqs6YO95biC44CB5a6H5rK75biC44CB5aSn5rSl5biC77yJIiwKICAgICAgInllYXIiOiAiMTk5NCIKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICI3MzQiLAogICAgICAiZW4iOiAiSGlzdG9yaWMgVmlsbGFnZXMgb2YgU2hpcmFrYXdhLWdvIGFuZCBHb2theWFtYSIsCiAgICAgICJqYSI6ICLnmb3lt53pg7fjg7vkupTnroflsbHjga7lkIjmjozpgKDjgorpm4bokL0iLAogICAgICAieWVhciI6ICIxOTk1IgogICAgfSwKICAgIHsKICAgICAgImlkIjogIjc3NSIsCiAgICAgICJlbiI6ICJIaXJvc2hpbWEgUGVhY2UgTWVtb3JpYWwgKEdlbmJha3UgRG9tZSkiLAogICAgICAiamEiOiAi5Y6f54iG44OJ44O844OgIiwKICAgICAgInllYXIiOiAiMTk5NiIKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICI3NzYiLAogICAgICAiZW4iOiAiSXRzdWt1c2hpbWEgU2hpbnRvIFNocmluZSIsCiAgICAgICJqYSI6ICLljrPls7bnpZ7npL4iLAogICAgICAieWVhciI6ICIxOTk2IgogICAgfSwKICAgIHsKICAgICAgImlkIjogIjg3MCIsCiAgICAgICJlbiI6ICJIaXN0b3JpYyBNb251bWVudHMgb2YgQW5jaWVudCBOYXJhIiwKICAgICAgImphIjogIuWPpOmDveWliOiJr+OBruaWh+WMluiyoSIsCiAgICAgICJ5ZWFyIjogIjE5OTgiCiAgICB9LAogICAgewogICAgICAiaWQiOiAiOTEzIiwKICAgICAgImVuIjogIlNocmluZXMgYW5kIFRlbXBsZXMgb2YgTmlra28iLAogICAgICAiamEiOiAi5pel5YWJ44Gu56S+5a+6IiwKICAgICAgInllYXIiOiAiMTk5OSIKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICI5NzIiLAogICAgICAiZW4iOiAiR3VzdWt1IFNpdGVzIGFuZCBSZWxhdGVkIFByb3BlcnRpZXMgb2YgdGhlIEtpbmdkb20gb2YgUnl1a3l1IiwKICAgICAgImphIjogIueQieeQg+eOi+WbveOBruOCsOOCueOCr+WPiuOBs+mWoumAo+mBuueUo+e+pCIsCiAgICAgICJ5ZWFyIjogIjIwMDAiCiAgICB9LAogICAgewogICAgICAiaWQiOiAiMTE5MyIsCiAgICAgICJlbiI6ICJTaGlyZXRva28iLAogICAgICAiamEiOiAi55+l5bqKIiwKICAgICAgInllYXIiOiAiMjAwNSIKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICIxMjQ2IiwKICAgICAgImVuIjogIkl3YW1pIEdpbnphbiBTaWx2ZXIgTWluZSBhbmQgaXRzIEN1bHR1cmFsIExhbmRzY2FwZSIsCiAgICAgICJqYSI6ICLnn7PopovpioDlsbHpgbrot6HjgajjgZ3jga7mlofljJbnmoTmma/oprMiLAogICAgICAieWVhciI6ICIyMDA3IgogICAgfSwKICAgIHsKICAgICAgImlkIjogIjEzNjIiLAogICAgICAiZW4iOiAiT2dhc2F3YXJhIElzbGFuZHMiLAogICAgICAiamEiOiAi5bCP56yg5Y6f6Ku45bO2IiwKICAgICAgInllYXIiOiAiMjAxMSIKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICIxMjc3IiwKICAgICAgImVuIjogIkhpcmFpenVtaSDigJMgVGVtcGxlcywgR2FyZGVucyBhbmQgQXJjaGFlb2xvZ2ljYWwgU2l0ZXMgUmVwcmVzZW50aW5nIHRoZSBCdWRkaGlzdCBQdXJlIExhbmQiLAogICAgICAiamEiOiAi5bmz5rOJ4oCV5LuP5Zu95Zyf77yI5rWE5Zyf77yJ44KS6KGo44GZ5bu656+J44O75bqt5ZyS5Y+K44Gz6ICD5Y+k5a2m55qE6YG66Leh576k4oCVIiwKICAgICAgInllYXIiOiAiMjAxMSIKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICIxNDE4IiwKICAgICAgImVuIjogIkZ1amlzYW4sIHNhY3JlZCBwbGFjZSBhbmQgc291cmNlIG9mIGFydGlzdGljIGluc3BpcmF0aW9uIiwKICAgICAgImphIjogIuWvjOWjq+WxseKAleS/oeS7sOOBruWvvuixoeOBqOiKuOihk+OBrua6kOaziSIsCiAgICAgICJ5ZWFyIjogIjIwMTMiCiAgICB9LAogICAgewogICAgICAiaWQiOiAiMTQ0OSIsCiAgICAgICJlbiI6ICJUb21pb2thIFNpbGsgTWlsbCBhbmQgUmVsYXRlZCBTaXRlcyIsCiAgICAgICJqYSI6ICLlr4zlsqHoo73ns7jloLTjgajntbnnlKPmpa3pgbrnlKPnvqQiLAogICAgICAieWVhciI6ICIyMDE0IgogICAgfSwKICAgIHsKICAgICAgImlkIjogIjE0ODQiLAogICAgICAiZW4iOiAiU2l0ZXMgb2YgSmFwYW7igJlzIE1laWppIEluZHVzdHJpYWwgUmV2b2x1dGlvbjogSXJvbiBhbmQgU3RlZWwsIFNoaXBidWlsZGluZyBhbmQgQ29hbCBNaW5pbmciLAogICAgICAiamEiOiAi5piO5rK75pel5pys44Gu55Sj5qWt6Z2p5ZG96YG655SjIOijvemJhOODu+ijvemLvOOAgemAoOiIueOAgeefs+eCreeUo+alrSIsCiAgICAgICJ5ZWFyIjogIjIwMTUiCiAgICB9LAogICAgewogICAgICAiaWQiOiAiMTUzNSIsCiAgICAgICJlbiI6ICJTYWNyZWQgSXNsYW5kIG9mIE9raW5vc2hpbWEgYW5kIEFzc29jaWF0ZWQgU2l0ZXMgaW4gdGhlIE11bmFrYXRhIFJlZ2lvbiIsCiAgICAgICJqYSI6ICLjgIznpZ7lrr/jgovls7bjgI3lrpflg4/jg7vmspbjg47ls7bjgajplqLpgKPpgbrnlKPnvqQiLAogICAgICAieWVhciI6ICIyMDE3IgogICAgfSwKICAgIHsKICAgICAgImlkIjogIjExNDIiLAogICAgICAiZW4iOiAiU2FjcmVkIFNpdGVzIGFuZCBQaWxncmltYWdlIFJvdXRlcyBpbiB0aGUgS2lpIE1vdW50YWluIFJhbmdlIiwKICAgICAgImphIjogIue0gOS8iuWxseWcsOOBrumciuWgtOOBqOWPguipo+mBkyIsCiAgICAgICJ5ZWFyIjogIjIwMDQiCiAgICB9LAogICAgewogICAgICAiaWQiOiAiMTQ5NSIsCiAgICAgICJlbiI6ICJIaWRkZW4gQ2hyaXN0aWFuIFNpdGVzIGluIHRoZSBOYWdhc2FraSBSZWdpb24iLAogICAgICAiamEiOiAi6ZW35bSO44Go5aSp6I2J5Zyw5pa544Gu5r2c5LyP44Kt44Oq44K344K/44Oz6Zai6YCj6YG655SjIiwKICAgICAgInllYXIiOiAiMjAxOCIKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICIxNTc0IiwKICAgICAgImVuIjogIkFtYW1pLU9zaGltYSBJc2xhbmQsIFRva3Vub3NoaW1hIElzbGFuZCwgTm9ydGhlcm4gcGFydCBvZiBPa2luYXdhIElzbGFuZCwgYW5kIElyaW9tb3RlIElzbGFuZCIsCiAgICAgICJqYSI6ICLlpYTnvo7lpKfls7bjgIHlvrPkuYvls7bjgIHmspbnuITls7bljJfpg6jlj4rjgbPopb/ooajls7YiLAogICAgICAieWVhciI6ICIyMDIxIgogICAgfSwKICAgIHsKICAgICAgImlkIjogIjE2MzIiLAogICAgICAiZW4iOiAiSm9tb24gUHJlaGlzdG9yaWMgU2l0ZXMgaW4gTm9ydGhlcm4gSmFwYW4iLAogICAgICAiamEiOiAi5YyX5rW36YGT44O75YyX5p2x5YyX44Gu57iE5paH6YG66Leh576kIiwKICAgICAgInllYXIiOiAiMjAyMSIKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICIxNjk4IiwKICAgICAgImVuIjogIlNhZG8gSXNsYW5kIEdvbGQgTWluZXMiLAogICAgICAiamEiOiAi5L2Q5rih5bO244Gu6YeR5bGxIiwKICAgICAgInllYXIiOiAiMjAyNCIKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICIxNTkzIiwKICAgICAgImVuIjogIk1venUtRnVydWljaGkgS29mdW4gR3JvdXA6IE1vdW5kZWQgVG9tYnMgb2YgQW5jaWVudCBKYXBhbiIsCiAgICAgICJqYSI6ICLnmb7oiIzps6Xjg7vlj6TluILlj6TlorPnvqTigJXlj6Tku6Pml6XmnKzjga7lorPlopPnvqTigJUiLAogICAgICAieWVhciI6ICIyMDE5IgogICAgfSwKICAgIHsKICAgICAgImlkIjogIjE3NTciLAogICAgICAiZW4iOiAiQW5jaWVudCBDYXBpdGFscyBvZiBBc3VrYSBhbmQgRnVqaXdhcmEiLAogICAgICAiamEiOiAi6aOb6bOl44O76Jek5Y6f44Gu5a6u6YO9IiwKICAgICAgInllYXIiOiAiMjAyNiIKICAgIH0KICBdLAogICJkcm9wcGVkX25vX2Nvb3JkIjogW10sCiAgImNvb3JkX2Zyb21fb3ZlcnJpZGVzIjogWwogICAgIjE1Njcg44Kk44O844Oa44Or77yI44OZ44Or44Ku44O877yJ5LuY6L+RIiwKICAgICI1MDkg44O044Kj44Kv44OI44Oq44Ki44Gu5rudIiwKICAgICI5NDYg44Oi44K544K/44Or5pen5qmLIiwKICAgICIxNzUyIOOCu+OCpOODiuODg+ODhOOCoeODreOBruadkeW9ueWgtO+8iOODleOCo+ODs+ODqeODs+ODie+8iSIsCiAgICAiMTc1NSDjg5rjgqTjg6vjg5rjg6vjg4bjg6Xjg7zjgrrln47vvIjjg5Xjg6njg7PjgrnvvIkiLAogICAgIjE3NjIg44Kk44K/44Oq44Ki5Lit6YOo77yI44Oe44Or44Kx5bee5LuY6L+R44CB5qaC55Wl77yJIiwKICAgICIxNzYwIOODmeOCseODiOODu+OCouOCv+WcsOS4i+ODouOCueOCr++8iOOCq+OCtuODleOCueOCv+ODs+OAgeamgueVpe+8iSIsCiAgICAiMTc1OSDjg47jgqTjg7Pjg7vjgqbjg6nlorPlopPnvqTvvIjjg6Ljg7PjgrTjg6vjgIHmpoLnlaXvvIkiLAogICAgIjE3MzIg44Kk44Ko44Oz44OI44Kl5bGx77yI44OZ44OI44OK44Og77yJIgogIF0sCiAgImRhbmdlcl9yYXdfdmFsdWVzIjogewogICAgIjAiOiAxMjE5LAogICAgIjEiOiA1NAogIH0KfQo=
+{
+  "generated_at": "2026-12-04T16:58:01.069Z",
+  "sources": {
+    "unesco": "https://whc.unesco.org/en/list/xml",
+    "wikidata": "https://query.wikidata.org/sparql"
+  },
+  "total": 1273,
+  "by_category": {
+    "C": 991,
+    "N": 240,
+    "M": 42
+  },
+  "danger": 54,
+  "with_ja": 897,
+  "with_image": 1128,
+  "grade": {
+    "in_100": 129,
+    "in_300": 361,
+    "in_700": 742
+  },
+  "grade_source": "curated",
+  "japan_count": 27,
+  "japan_unmatched_official_name": [],
+  "japan": [
+    {
+      "id": "1321",
+      "en": "The Architectural Work of Le Corbusier, an Outstanding Contribution to the Modern Movement",
+      "ja": "ル・コルビュジエの建築作品―近代建築運動への顕著な貢献―",
+      "year": "2016"
+    },
+    {
+      "id": "660",
+      "en": "Buddhist Monuments in the Horyu-ji Area",
+      "ja": "法隆寺地域の仏教建造物",
+      "year": "1993"
+    },
+    {
+      "id": "661",
+      "en": "Himeji-jo",
+      "ja": "姫路城",
+      "year": "1993"
+    },
+    {
+      "id": "662",
+      "en": "Yakushima",
+      "ja": "屋久島",
+      "year": "1993"
+    },
+    {
+      "id": "663",
+      "en": "Shirakami-Sanchi",
+      "ja": "白神山地",
+      "year": "1993"
+    },
+    {
+      "id": "688",
+      "en": "Historic Monuments of Ancient Kyoto (Kyoto, Uji and Otsu Cities)",
+      "ja": "古都京都の文化財（京都市、宇治市、大津市）",
+      "year": "1994"
+    },
+    {
+      "id": "734",
+      "en": "Historic Villages of Shirakawa-go and Gokayama",
+      "ja": "白川郷・五箇山の合掌造り集落",
+      "year": "1995"
+    },
+    {
+      "id": "775",
+      "en": "Hiroshima Peace Memorial (Genbaku Dome)",
+      "ja": "原爆ドーム",
+      "year": "1996"
+    },
+    {
+      "id": "776",
+      "en": "Itsukushima Shinto Shrine",
+      "ja": "厳島神社",
+      "year": "1996"
+    },
+    {
+      "id": "870",
+      "en": "Historic Monuments of Ancient Nara",
+      "ja": "古都奈良の文化財",
+      "year": "1998"
+    },
+    {
+      "id": "913",
+      "en": "Shrines and Temples of Nikko",
+      "ja": "日光の社寺",
+      "year": "1999"
+    },
+    {
+      "id": "972",
+      "en": "Gusuku Sites and Related Properties of the Kingdom of Ryukyu",
+      "ja": "琉球王国のグスク及び関連遺産群",
+      "year": "2000"
+    },
+    {
+      "id": "1193",
+      "en": "Shiretoko",
+      "ja": "知床",
+      "year": "2005"
+    },
+    {
+      "id": "1246",
+      "en": "Iwami Ginzan Silver Mine and its Cultural Landscape",
+      "ja": "石見銀山遺跡とその文化的景観",
+      "year": "2007"
+    },
+    {
+      "id": "1362",
+      "en": "Ogasawara Islands",
+      "ja": "小笠原諸島",
+      "year": "2011"
+    },
+    {
+      "id": "1277",
+      "en": "Hiraizumi – Temples, Gardens and Archaeological Sites Representing the Buddhist Pure Land",
+      "ja": "平泉―仏国土（浄土）を表す建築・庭園及び考古学的遺跡群―",
+      "year": "2011"
+    },
+    {
+      "id": "1418",
+      "en": "Fujisan, sacred place and source of artistic inspiration",
+      "ja": "富士山―信仰の対象と芸術の源泉",
+      "year": "2013"
+    },
+    {
+      "id": "1449",
+      "en": "Tomioka Silk Mill and Related Sites",
+      "ja": "富岡製糸場と絹産業遺産群",
+      "year": "2014"
+    },
+    {
+      "id": "1484",
+      "en": "Sites of Japan’s Meiji Industrial Revolution: Iron and Steel, Shipbuilding and Coal Mining",
+      "ja": "明治日本の産業革命遺産 製鉄・製鋼、造船、石炭産業",
+      "year": "2015"
+    },
+    {
+      "id": "1535",
+      "en": "Sacred Island of Okinoshima and Associated Sites in the Munakata Region",
+      "ja": "「神宿る島」宗像・沖ノ島と関連遺産群",
+      "year": "2017"
+    },
+    {
+      "id": "1142",
+      "en": "Sacred Sites and Pilgrimage Routes in the Kii Mountain Range",
+      "ja": "紀伊山地の霊場と参詣道",
+      "year": "2004"
+    },
+    {
+      "id": "1495",
+      "en": "Hidden Christian Sites in the Nagasaki Region",
+      "ja": "長崎と天草地方の潜伏キリシタン関連遺産",
+      "year": "2018"
+    },
+    {
+      "id": "1574",
+      "en": "Amami-Oshima Island, Tokunoshima Island, Northern part of Okinawa Island, and Iriomote Island",
+      "ja": "奄美大島、徳之島、沖縄島北部及び西表島",
+      "year": "2021"
+    },
+    {
+      "id": "1632",
+      "en": "Jomon Prehistoric Sites in Northern Japan",
+      "ja": "北海道・北東北の縄文遺跡群",
+      "year": "2021"
+    },
+    {
+      "id": "1698",
+      "en": "Sado Island Gold Mines",
+      "ja": "佐渡島の金山",
+      "year": "2024"
+    },
+    {
+      "id": "1593",
+      "en": "Mozu-Furuichi Kofun Group: Mounded Tombs of Ancient Japan",
+      "ja": "百舌鳥・古市古墳群―古代日本の墳墓群―",
+      "year": "2019"
+    },
+    {
+      "id": "1757",
+      "en": "Ancient Capitals of Asuka and Fujiwara",
+      "ja": "飛鳥・藤原の宮都",
+      "year": "2026"
+    }
+  ],
+  "dropped_no_coord": [],
+  "coord_from_overrides": [
+    "1567 イーペル（ベルギー）付近",
+    "509 ヴィクトリアの滝",
+    "946 モスタル旧橋",
+    "1752 セイナッツァロの村役場（フィンランド）",
+    "1755 ペイルペルテューズ城（フランス）",
+    "1762 イタリア中部（マルケ州付近、概略）",
+    "1760 ベケト・アタ地下モスク（カザフスタン、概略）",
+    "1759 ノイン・ウラ墳墓群（モンゴル、概略）",
+    "1732 イエントゥ山（ベトナム）"
+  ],
+  "danger_raw_values": {
+    "0": 1219,
+    "1": 54
+  }
+}

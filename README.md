@@ -1,12 +1,13 @@
 # 世界遺産グローブ（世界遺産検定の学習用）
 
 3D地球儀に全世界遺産をプロットし、検定の級（3級／2級／準1級／1級）と種別で絞り込めるWebアプリ。静的サイト（ビルド不要、`data/sites.geojson` を読むだけ）。
+公開：https://arshoyy.github.io/sekaken-globe/
 
-> 仮置き：新規リポジトリ（例 `arshoyy/sekaken-globe`）ができるまで claude-notify の `apps/sekaken-globe/` に置いている。移すときはこのフォルダと `.github/workflows/sekaken-globe-data.yml` をそのまま持っていく（ワークフローの `working-directory` と `paths` を直す）。
+- **地球儀**（`index.html`）：3級の遺産にはカードに日本語の「ひとことで言うと」（`data/ja-notes.csv`）が出る。`#site-<UNESCO ID>` で特定の遺産を開ける。
+- **ドリル**（`drill.html`）：3級の4択112問。ミニ模試（本番の配点比率どおり）・分野別・苦手だけ・未回答から。解説の「地球儀で場所を見る」から該当の遺産へ飛ぶ。記録はブラウザの localStorage。
 
 ## 動かし方
 ```
-cd apps/sekaken-globe
 python3 -m http.server 8000   # → http://localhost:8000/
 ```
 地図（MapLibre GL JS 5.6.0・CARTO dark-matter）とフォントは CDN から読む。
@@ -21,6 +22,10 @@ python3 -m http.server 8000   # → http://localhost:8000/
   5. 件数・日本の遺産・公式和名の照合漏れ・座標なしで除外したものを `data/build-report.json` に出す
 - 取得に失敗したら、ダミーは作らずに失敗で止まる。
 - テスト：`node --test tests/build.test.mjs`（オフラインの見本データ）
+
+## 3級の範囲（世界の遺産）と日本語解説
+- `node scripts/curate-3kyu.mjs` が、出題されやすい世界の遺産約100件を英語名で照合し、`grade-flags.csv` の in_100（source=curated）と `data/ja-notes.csv` を書き出す。公式テキストの目次とは未照合なので画面にもそう出している。
+- build は source=curated / official の行があれば推定し直さない。年1回のデータ更新のあとは curate-3kyu.mjs も実行する。
 
 ## 級フィルター
 - 公式に公開されているのは件数だけ（3級＝日本全＋世界100、2級＝日本全＋世界300、準1級＝日本全＋世界700、1級＝全件）。

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>世界遺産グローブ</title>
-  <meta name="description" content="世界遺産検定の学習用。3D地球儀に全世界遺産をプロットし、級で絞り込めます。">
+  <meta name="description" content="世界遺産検定の学習用。3D地球儀に全世界遺産をプロットし、級で絞り込めます。3級ドリル付き。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@200;300;500&display=swap" rel="stylesheet">
@@ -16,6 +16,7 @@
 
   <header class="bar">
     <div class="brand">世界遺産<span>グローブ</span></div>
+    <nav class="tabs" aria-label="画面の切り替え"><a href="./" aria-current="page">地球儀</a><a href="drill.html">ドリル</a></nav>
     <div class="search">
       <input id="q" type="search" placeholder="遺産名・国で検索" autocomplete="off" aria-label="遺産を検索">
       <ul id="suggest" role="listbox" hidden></ul>
@@ -35,7 +36,7 @@
 
   <div class="status">
     <div class="count"><strong id="count">–</strong><span id="total"></span></div>
-    <div class="note" id="gradeNote">世界の遺産の級の範囲は<b>推定</b>（公式テキスト未照合）</div>
+    <div class="note" id="gradeNote"></div>
   </div>
 
   <button id="random" class="random" title="ランダムに1件へ飛ぶ">ランダムで旅する</button>
@@ -53,6 +54,7 @@
         <dt>登録基準</dt><dd id="cardCriteria"></dd>
         <dt>対象級</dt><dd id="cardGrades"></dd>
       </dl>
+      <div class="point" id="cardPoint" hidden><h3>ひとことで言うと</h3><p id="cardNote"></p></div>
       <h3>概要 <small>（UNESCO 英文）</small></h3>
       <p class="desc" id="cardDesc"></p>
       <a id="cardLink" class="link" target="_blank" rel="noopener">UNESCO 公式ページ ↗</a>
@@ -60,7 +62,7 @@
   </aside>
 
   <footer class="credit">
-    データ：<a href="https://whc.unesco.org/en/list/" target="_blank" rel="noopener">UNESCO World Heritage Centre</a>（© UNESCO）・<a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>（CC0）／個人の学習用。検定の級の範囲は推定です。
+    データ：<a href="https://whc.unesco.org/en/list/" target="_blank" rel="noopener">UNESCO World Heritage Centre</a>（© UNESCO）・<a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>（CC0）／個人の学習用。3級の世界の遺産は出題されやすいものを選んだもので、公式テキストの目次とは照合していません（2級以上は推定）。
   </footer>
 
   <div id="error" class="error" hidden></div>

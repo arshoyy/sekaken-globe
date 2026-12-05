@@ -50,6 +50,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .brand { font-weight: 200; font-size: 22px; letter-spacing: .08em; margin-right: 6px; white-space: nowrap; }
 .brand span { color: var(--accent); margin-left: .2em; }
 
+.tabs { display: inline-flex; padding: 3px; border-radius: 999px; background: var(--glass); border: 1px solid var(--line); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.tabs a { padding: 7px 14px; border-radius: 999px; font-size: 14px; color: var(--muted); text-decoration: none; white-space: nowrap; }
+.tabs a[aria-current="page"] { background: rgba(255,255,255,.14); color: var(--text); }
+.tabs a:hover { color: var(--text); }
+.point { margin: 0 0 16px; padding: 12px 14px; border-radius: 12px; background: rgba(143,196,255,.08); border: 1px solid rgba(143,196,255,.25); }
+.point[hidden] { display: none; }
+.point h3 { color: var(--accent); }
+.point p { margin: 0; font-size: 15px; line-height: 1.75; font-weight: 400; }
 .search { position: relative; flex: 1 1 220px; max-width: 360px; }
 .search input {
   width: 100%; padding: 10px 14px; border-radius: 999px;
@@ -146,7 +154,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 @media (max-width: 720px) {
   .bar { top: 10px; gap: 8px; }
-  .brand { font-size: 18px; width: 100%; }
+  .brand { font-size: 18px; }
+  .tabs { margin-left: auto; }
+  .tabs a { padding: 6px 12px; font-size: 13px; }
   .search { max-width: none; flex-basis: 100%; }
   .seg button { padding: 6px 10px; font-size: 13px; }
   .count strong { font-size: 34px; }

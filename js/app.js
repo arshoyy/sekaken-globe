@@ -15,6 +15,14 @@ let all = [];
 let byId = new Map();
 let engine;
 let visible = [];
+const notes = new Map(); // unesco_id -> { ja, note }
+
+const GRADE_NOTE = {
+  '3': '3級の世界の遺産は<b>出題されやすい約100件</b>を選んだもの（公式テキストの目次とは未照合）',
+  '2': '2級・準1級の世界の遺産の範囲は<b>推定</b>（公式テキスト未照合）',
+  p1: '2級・準1級の世界の遺産の範囲は<b>推定</b>（公式テキスト未照合）',
+  '1': '',
+};
 
 function inGrade(p, grade) {
   const flag = GRADES[grade].flag;
@@ -26,6 +34,7 @@ function applyFilters() {
   engine?.setData({ type: 'FeatureCollection', features: visible });
   $('count').textContent = visible.length.toLocaleString('ja-JP');
   $('total').textContent = `/ ${all.length.toLocaleString('ja-JP')} 件`;
+  $('gradeNote').innerHTML = GRADE_NOTE[state.grade];
   $('gradeNote').hidden = state.grade === '1';
 }
 
@@ -59,13 +68,16 @@ function showCard(id) {
   setText('cardYear', p.year ? `${p.year}年` : null);
   setText('cardCriteria', p.criteria || null);
   setText('cardDesc', p.desc || '（概要なし）');
+  const n = notes.get(String(p.id));
+  $('cardPoint').hidden = !n?.note;
+  $('cardNote').textContent = n?.note ?? '';
 
   const g = $('cardGrades');
   g.replaceChildren(document.createTextNode(gradesOf(p).join('・')));
   if (!p.japan && p.grade_source !== 'official') {
     const e = document.createElement('span');
     e.className = 'est';
-    e.textContent = '（1級以外は推定）';
+    e.textContent = p.in_100 ? '（3級は出題されやすいものを選定）' : '（1級以外は推定）';
     g.append(' ', e);
   }
 
@@ -81,9 +93,11 @@ function showCard(id) {
   $('cardLink').href = p.url;
   $('card').hidden = false;
   $('card').scrollTop = 0;
+  if (location.hash !== `#site-${id}`) history.replaceState(null, '', `#site-${id}`);
 }
 
 function hideCard() {
+  if (location.hash.startsWith('#site-')) history.replaceState(null, '', location.pathname + location.search);
   $('card').hidden = true;
   state.selected = null;
   engine?.select(null);
@@ -184,6 +198,34 @@ function showError(msg) {
   el.hidden = false;
 }
 
+function parseCsvLine(line) {
+  const out = []; let cur = ''; let q = false;
+  for (let i = 0; i < line.length; i++) {
+    const c = line[i];
+    if (q) { if (c === '"' && line[i + 1] === '"') { cur += '"'; i++; } else if (c === '"') q = false; else cur += c; }
+    else if (c === '"') q = true; else if (c === ',') { out.push(cur); cur = ''; } else cur += c;
+  }
+  out.push(cur);
+  return out;
+}
+
+async function loadNotes() {
+  try {
+    const res = await fetch('data/ja-notes.csv');
+    if (!res.ok) return;
+    const rows = (await res.text()).split('\n').filter((l) => l && !l.startsWith('#')).slice(1);
+    for (const l of rows) {
+      const [id, ja, note] = parseCsvLine(l);
+      notes.set(id, { ja, note });
+    }
+  } catch { /* 解説がなくても地球儀は動く */ }
+}
+
+function siteFromHash() {
+  const m = location.hash.match(/^#site-([\w-]+)$/);
+  return m && byId.has(m[1]) ? m[1] : null;
+}
+
 async function main() {
   setupControls();
   try {
@@ -191,15 +233,28 @@ async function main() {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const fc = await res.json();
     all = fc.features;
+    await loadNotes();
+    for (const f of all) {
+      const n = notes.get(String(f.properties.id));
+      if (n?.ja) f.properties.ja = n.ja;
+    }
     byId = new Map(all.map((f) => [String(f.properties.id), f]));
   } catch (e) {
     showError(`遺産データ（data/sites.geojson）を読み込めませんでした：${e.message}。データ生成（scripts/build-data.mjs）がまだ実行されていない可能性があります。`);
     return;
   }
   applyFilters();
+  const first = siteFromHash();
+  if (first) showCard(first); // 地球儀の読み込みを待たずにカードを出す
+  window.addEventListener('hashchange', () => { const id = siteFromHash(); if (id && id !== state.selected) goTo(id); });
   try {
     engine = await createEngine($('globe'), { onSelect: showCard });
     applyFilters();
+    if (state.selected) {
+      const f = byId.get(state.selected);
+      engine.select(state.selected);
+      engine.flyTo(f.geometry.coordinates);
+    }
   } catch (e) {
     showError(`地球儀を表示できませんでした：${e.message ?? e}`);
   }

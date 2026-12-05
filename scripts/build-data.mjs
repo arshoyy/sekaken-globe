@@ -103,12 +103,13 @@ async function main() {
   await mkdir(outDir, { recursive: true });
   const flagsPath = join(outDir, 'grade-flags.csv');
   let flagRows = existsSync(flagsPath) ? parseCsv(await readFile(flagsPath, 'utf8')) : [];
-  const hasOfficial = flagRows.some((r) => r.source === 'official');
-  if (hasOfficial) {
-    console.log('  official の行があるので grade-flags.csv をそのまま使う（推定し直さない）');
+  const kept = flagRows.find((r) => r.source === 'official' || r.source === 'curated')?.source;
+  const hasOfficial = kept === 'official';
+  if (kept) {
+    console.log(`  ${kept} の行があるので grade-flags.csv をそのまま使う（推定し直さない。curated は scripts/curate-3kyu.mjs で作り直す）`);
   } else {
     flagRows = estimateGradeFlags(sites);
-    await writeFile(flagsPath, '# 級フラグ。source=official の行が1つでもあれば build は推定し直さない（公式テキスト目次ベースに差し替えるときはこの形式で）\n'
+    await writeFile(flagsPath, '# 級フラグ。source=official（または curated）の行が1つでもあれば build は推定し直さない（公式テキスト目次ベースに差し替えるときはこの形式で）\n'
       + toCsv(flagRows, ['unesco_id', 'in_100', 'in_300', 'in_700', 'source']));
   }
   const flagMap = new Map(flagRows.map((r) => [String(r.unesco_id), {
@@ -148,7 +149,7 @@ async function main() {
     with_ja: count((f) => f.properties.ja),
     with_image: count((f) => f.properties.img),
     grade: { in_100: count((f) => f.properties.in_100), in_300: count((f) => f.properties.in_300), in_700: count((f) => f.properties.in_700) },
-    grade_source: hasOfficial ? 'official' : 'estimated',
+    grade_source: kept ?? 'estimated',
     japan_count: japan.length,
     japan_unmatched_official_name: japan.filter((j) => !j.ja).map((j) => `${j.id} ${j.en}`),
     japan,
