@@ -1,0 +1,39 @@
+# 世界遺産地球儀：UNESCO XML ＋ Wikidata から data/sites.geojson を作る（AIなし）。
+# 手動実行か、データ生成スクリプトの変更時に動く。取得に失敗したらコミットせずに失敗で終わる。
+name: sekaken-globe-data
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "data/ja-official-names.csv"
+      - "data/coord-overrides.csv"
+permissions:
+  contents: write
+concurrency:
+  group: sekaken-globe-data
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: .
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node --test tests/build.test.mjs
+      - run: node scripts/build-data.mjs
+      - name: 生成結果
+        run: cat data/build-report.json | head -60
+      - name: コミット
+        run: |
+          git config user.name "notify-bot"
+          git config user.email "notify-bot@users.noreply.github.com"
+          git add data/sites.geojson data/build-report.json data/grade-flags.csv
+          git commit -m "sekaken-globe: データ生成 $(date -u +%F) [skip ci]" || exit 0
+          git pull --rebase -q origin main
+          git push
