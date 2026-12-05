@@ -2,14 +2,14 @@
 // - 自前のファイル：ネット優先、つながらなければ保存した版を使う（更新がすぐ反映される）
 // - CDN（MapLibre・フォント）：保存した版を優先
 // - 地図タイル：保存した版を優先し、上限を超えたら古いものから消す
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL = `shell-${VERSION}`;
 const LIBS = `libs-${VERSION}`;
 const TILES = 'tiles';
 const TILE_MAX = 600;
 const PRECACHE = [
   './', 'index.html', 'drill.html', 'css/style.css', 'js/app.js', 'js/engine-maplibre.js',
-  'data/sites.geojson', 'data/ja-notes.csv', 'manifest.webmanifest',
+  'data/sites.geojson', 'data/ja-notes.csv', 'data/questions.json', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png',
 ];
 
