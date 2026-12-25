@@ -139,7 +139,7 @@ footer{margin-top:32px;font-size:13px;color:var(--sub)}
 `);
 
 // sitemap と robots
-const urls = ['', 'drill.html', 'guide/', 'guide/japan.html', 'guide/world.html', 'guide/kiso.html'];
+const urls = ['', 'drill.html', 'drill2.html', 'guide/', 'guide/japan.html', 'guide/world.html', 'guide/kiso.html'];
 writeFileSync(new URL('../sitemap.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${BASE}${u}</loc></url>`).join('\n')}

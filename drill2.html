@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1d3f7a">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="世界遺産">
+
+<title>世界遺産検定2級 無料ドリル（4択200問）｜世界遺産グローブ</title>
+<meta name="description" content="世界遺産検定2級レベルの4択200問。地域別・60問模試・苦手だけ。登録なし・無料。解説から地球儀で場所を確かめられます。">
+<link rel="canonical" href="https://arshoyy.github.io/sekaken-globe/drill2.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap">
+<style>
+/* VOICE: 通勤電車で1問ずつ進められる、落ち着いた検定ドリル
+   IDEA: 旅券（パスポート）の査証ページ。正解した遺産にスタンプが押されていく
+   PICTURE: 開いてすぐの出題カードそのもの＋分野ごとの押印メーター
+   COLOUR and TYPE: 紙 #f6f4ee / 藍 #1d3f7a / 朱 #d2462b / 墨 #16202e、Zen Kaku Gothic New
+   LAYOUT: 小さな見出し → 学習状況と出題モード → 出題カード（全幅） */
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ee,#11161f);--card:light-dark(#fff,#1a2130);--ink:light-dark(#16202e,#e9edf4);--sub:light-dark(#5b6474,#9ba6b8);--line:light-dark(#dcd8cd,#2c3546);--ai:light-dark(#1d3f7a,#8fb0ea);--shu:light-dark(#d2462b,#ff7a5c);--ok:light-dark(#1f7a4d,#5fd09a);--okbg:light-dark(#e6f4ec,#173327);--ngbg:light-dark(#fbe9e4,#3a1d18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--shu);outline-offset:2px}
+.wrap{max-width:860px;margin:0 auto;padding:calc(clamp(16px,3vw,32px) + env(safe-area-inset-top)) max(4vw,14px,env(safe-area-inset-right)) calc(48px + env(safe-area-inset-bottom)) max(4vw,14px,env(safe-area-inset-left))}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+.tabs{display:inline-flex;padding:3px;border-radius:999px;border:1px solid var(--line);background:var(--card);margin-bottom:14px}
+.tabs a{padding:8px 16px;border-radius:999px;font-size:14px;color:var(--sub);text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
+.tabs a[aria-current=page]{background:var(--ai);color:light-dark(#fff,#0f1622);font-weight:700}
+.globe{display:inline-block;margin-top:8px;color:var(--ai);font-weight:700;text-decoration:none;font-size:14px;padding:6px 0}
+.globe:hover{text-decoration:underline}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+h1{font-size:clamp(26px,4.5vw,36px);line-height:1.1;margin:0;font-weight:900;text-wrap:balance}
+h1 small{display:block;font-size:14px;font-weight:700;color:var(--ai);margin-bottom:6px}
+.meta{color:var(--sub);font-size:13px}
+</style>
+<nav class="tabs" aria-label="画面の切り替え"><a href="./">地球儀</a><a href="drill.html">3級ドリル</a><a href="drill2.html" aria-current="page">2級ドリル</a><a href="guide/">まとめ</a></nav>
+<header>
+  <h1><small>日本の全遺産＋世界の主な遺産を地域別に（自作200問）</small>世界遺産検定2級 ドリル</h1>
+  <div class="meta" id="meta">問題を読み込み中…</div>
+</header>
+
+<style>
+.home{display:grid;gap:16px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.panel h2{font-size:17px;margin:0 0 12px}
+.meters{display:grid;gap:10px}
+.m{display:grid;grid-template-columns:7.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;font-size:14px}
+.bar{height:12px;border-radius:99px;background:light-dark(#ece8de,#252e3e);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ai);border-radius:99px;transition:width .5s}
+.m .n{text-align:right;color:var(--sub);white-space:nowrap;font-variant-numeric:tabular-nums}
+.m .w{font-size:12px;color:var(--sub)}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:10px}
+.mode{text-align:left;background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:14px;min-height:44px}
+.mode b{display:block;font-size:16px}
+.mode span{font-size:13px;color:var(--sub)}
+.mode.main{background:var(--ai);border-color:var(--ai);color:#fff}
+.mode.main span{color:light-dark(#d5e0f5,#16202e)}
+:root[data-theme=dark] .mode.main,.mode.main{color:light-dark(#fff,#0f1622)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{border:1.5px solid var(--line);background:var(--bg);border-radius:99px;padding:8px 14px;min-height:44px;font-size:14px}
+.chip:hover,.mode:hover{border-color:var(--ai)}
+.note{font-size:13px;color:var(--sub);margin:10px 0 0}
+.reset{background:none;border:0;color:var(--sub);text-decoration:underline;font-size:13px;padding:8px 0;min-height:44px}
+</style>
+<section class="home" id="home">
+  <div class="panel">
+    <h2>出題モード</h2>
+    <div class="modes">
+      <button class="mode main" data-mode="mock"><b>ミニ模試 20問</b><span>全分野からまんべんなく</span></button>
+      <button class="mode" data-mode="full"><b>60問模試</b><span>全分野から60問（配点比率は公式と照合していません）</span></button>
+      <button class="mode" data-mode="rand"><b>ランダム10問</b><span>全範囲からサクッと</span></button>
+      <button class="mode" data-mode="weak"><b>苦手だけ</b><span id="weakN">前回まちがえた問題</span></button>
+      <button class="mode" data-mode="new"><b>未回答から</b><span id="newN">まだ解いていない問題</span></button>
+    </div>
+    <div class="chips" id="chips"></div>
+    <p class="note">分野ごとに練習するときは上のボタンから。数字キー1〜4で選択、Enterで次へ進めます。</p>
+  </div>
+  <div class="panel">
+    <h2>学習状況（直近の回答が正解の問題数）</h2>
+    <div class="meters" id="meters"></div>
+    <p class="note">本番の出題比率：基礎知識25%・日本の遺産30%・世界の自然遺産10%・世界の文化遺産30%・その他5%。記録はこのブラウザにだけ残ります。</p>
+    <button class="reset" id="reset">記録をリセット</button>
+  </div>
+</section>
+
+<style>
+.quiz{display:none}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;font-size:14px;color:var(--sub)}
+.back{background:none;border:0;color:var(--ai);font-weight:700;padding:8px 0;min-height:44px}
+.prog{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin-bottom:14px}
+.prog i{display:block;height:100%;background:var(--shu);transition:width .3s}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,30px);position:relative;overflow:hidden}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--ai);border:1.5px solid var(--ai);border-radius:6px;padding:1px 8px;margin-bottom:10px}
+.q{padding-right:46px;font-size:clamp(18px,2.6vw,21px);font-weight:700;line-height:1.55;margin:0 0 18px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:52px;line-height:1.5}
+.opt:hover:not(:disabled){border-color:var(--ai)}
+.opt .k{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;border:1.5px solid var(--line);color:var(--sub)}
+.opt:disabled{cursor:default}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}
+.opt.ok .k{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.ng{background:var(--ngbg);border-color:var(--shu)}
+.opt.ng .k{background:var(--shu);border-color:var(--shu);color:#fff}
+.exp{display:none;margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--bg);border-left:4px solid var(--ai)}
+.exp b{display:block;margin-bottom:4px}
+.exp.show{display:block}
+.stamp{position:absolute;right:12px;top:10px;width:58px;height:58px;border:3px solid var(--shu);color:var(--shu);border-radius:50%;display:none;place-items:center;font-weight:900;font-size:12px;transform:rotate(-14deg);opacity:.85;text-align:center;line-height:1.1}
+.stamp.show{display:grid;animation:pop .35s ease-out}
+.stamp.ng{border-color:var(--sub);color:var(--sub)}
+@keyframes pop{from{transform:rotate(-14deg) scale(1.6);opacity:0}to{transform:rotate(-14deg) scale(1);opacity:.85}}
+.next{margin-top:16px;width:100%;min-height:52px;border:0;border-radius:12px;background:var(--ai);color:light-dark(#fff,#0f1622);font-weight:700;font-size:16px;display:none}
+.next.show{display:block}
+</style>
+<section class="quiz" id="quiz">
+  <div class="top"><button class="back" id="back">← もどる</button><span id="count"></span></div>
+  <div class="prog"><i id="progbar"></i></div>
+  <div class="card">
+    <div class="stamp" id="stamp"></div>
+    <span class="tag" id="tag"></span>
+    <p class="q" id="q"></p>
+    <div class="opts" id="opts"></div>
+    <div class="exp" id="exp"></div>
+    <button class="next" id="next">次の問題へ</button>
+  </div>
+</section>
+
+<style>
+.result{display:none}
+.score{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 6px}
+.score b{font-size:clamp(44px,8vw,64px);line-height:1;color:var(--ai);font-variant-numeric:tabular-nums}
+.verdict{font-weight:700;font-size:18px}
+.list{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.list li{display:grid;grid-template-columns:1.6em minmax(0,1fr);gap:8px;font-size:14px;padding:10px 12px;border-radius:10px;background:var(--bg)}
+.list .x{color:var(--shu);font-weight:900}.list .o{color:var(--ok);font-weight:900}
+.list small{display:block;color:var(--sub)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.row button{flex:1 1 180px;min-height:48px;border-radius:12px;border:1.5px solid var(--ai);background:var(--card);color:var(--ai);font-weight:700}
+.row button.p{background:var(--ai);color:light-dark(#fff,#0f1622)}
+</style>
+<section class="result" id="result">
+  <div class="panel">
+    <div class="score"><b id="pct"></b><span class="verdict" id="verdict"></span></div>
+    <div class="meta" id="rsub"></div>
+    <div class="row"><button class="p" id="again">同じモードでもう一度</button><button id="rweak">まちがえた問題だけ</button><button id="home2">ホームへ</button></div>
+    <ul class="list" id="rlist"></ul>
+  </div>
+</section>
+
+</div>
+
+<script>
+{
+const SEC={k:"基礎知識",j:"日本の遺産",a:"アジア・オセアニア",e:"ヨーロッパ",f:"アフリカ・中東",m:"南北アメリカ"};
+let Q=[]; // data/questions.json から読み込む
+
+const GEO={};
+const LS="isan2-v1";
+let st={};try{st=JSON.parse(localStorage.getItem(LS))||{}}catch(e){st={}}
+const save=()=>{try{localStorage.setItem(LS,JSON.stringify(st))}catch(e){}};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const bySec=s=>Q.filter(q=>q[1]===s);
+
+let run=null;
+function show(v){for(const id of["home","quiz","result"])$(id).style.display=id===v?(id==="home"?"grid":"block"):"none";window.scrollTo(0,0)}
+
+function renderHome(){
+  $("meta").textContent=`全${Q.length}問・2026年8月時点の情報`;
+  $("meters").innerHTML=Object.keys(SEC).map(s=>{const qs=bySec(s),ok=qs.filter(q=>st[q[0]]?.l===1).length,ng=qs.filter(q=>st[q[0]]?.l===0).length;
+    return `<div class="m"><span>${SEC[s]}</span><div class="bar"><i style="width:${ok/qs.length*100}%"></i></div><span class="n">${ok}/${qs.length}${ng?`<br><span class="w">苦手${ng}</span>`:""}</span></div>`}).join("");
+  $("chips").innerHTML=Object.keys(SEC).map(s=>`<button class="chip" data-sec="${s}">${SEC[s]}（${bySec(s).length}）</button>`).join("");
+  const w=Q.filter(q=>st[q[0]]?.l===0).length,n=Q.filter(q=>!st[q[0]]).length;
+  $("weakN").textContent=w?`前回まちがえた${w}問`:"まだありません";
+  $("newN").textContent=n?`残り${n}問`:"全問回答済み";
+  show("home");
+}
+
+function pick(mode,sec){
+  if(mode==="sec")return shuf(bySec(sec));
+  if(mode==="rand")return shuf(Q).slice(0,10);
+  if(mode==="weak")return shuf(Q.filter(q=>st[q[0]]?.l===0));
+  if(mode==="new")return shuf(Q.filter(q=>!st[q[0]])).slice(0,10);
+  if(mode==="retry")return shuf(run.list.filter((q,i)=>!run.res[i]));
+  // 2級：収録数の比率でおおよそ配分（公式の配点比率とは未照合）
+  const plan=mode==="full"?{k:12,j:14,a:9,e:12,f:6,m:7}:{k:4,j:5,a:3,e:4,f:2,m:2};
+  return shuf(Object.entries(plan).flatMap(([s,n])=>shuf(bySec(s)).slice(0,n)));
+}
+
+function start(mode,sec){
+  const list=pick(mode,sec);
+  if(!list.length){$("meta").textContent=mode==="weak"?"苦手な問題はまだありません":"出題できる問題がありません";return}
+  run={mode,sec,list,i:0,res:[],label:mode==="sec"?SEC[sec]:{mock:"ミニ模試",full:"60問模試",rand:"ランダム",weak:"苦手だけ",new:"未回答から",retry:"まちがえた問題"}[mode]};
+  show("quiz");ask();
+}
+
+function ask(){
+  const q=run.list[run.i];
+  run.order=shuf([0,1,2,3]);run.done=false;
+  $("count").textContent=`${run.label}　${run.i+1} / ${run.list.length}`;
+  $("progbar").style.width=`${run.i/run.list.length*100}%`;
+  $("tag").textContent=SEC[q[1]];
+  $("q").textContent=q[2];
+  $("opts").innerHTML=run.order.map((o,k)=>`<button class="opt" data-k="${k}"><span class="k">${k+1}</span><span>${esc(q[3][o])}</span></button>`).join("");
+  $("exp").className="exp";$("stamp").className="stamp";$("next").className="next";
+}
+
+function answer(k){
+  if(run.done)return;run.done=true;
+  const q=run.list[run.i],ok=run.order[k]===0;
+  run.res[run.i]=ok;
+  const r=st[q[0]]||{c:0,w:0};ok?r.c++:r.w++;r.l=ok?1:0;st[q[0]]=r;save();
+  [...$("opts").children].forEach((b,j)=>{b.disabled=true;if(run.order[j]===0)b.classList.add("ok");else if(j===k)b.classList.add("ng")});
+  $("stamp").textContent=ok?"正解":"もう一度";$("stamp").className="stamp show"+(ok?"":" ng");
+  const g=GEO[q[0]];
+  $("exp").innerHTML=`<b>${ok?"正解":"正解は「"+esc(q[3][0])+"」"}</b>${esc(q[4])}`+(g?`<br><a class="globe" href="./#site-${g}">地球儀で場所を見る →</a>`:"");$("exp").className="exp show";
+  $("next").textContent=run.i+1<run.list.length?"次の問題へ":"結果を見る";$("next").className="next show";$("next").focus({preventScroll:true});
+}
+
+function next(){run.i++;if(run.i<run.list.length)ask();else finish()}
+
+function finish(){
+  const n=run.list.length,c=run.res.filter(Boolean).length,p=Math.round(c/n*100);
+  $("pct").textContent=p+"%";
+  $("verdict").textContent=p>=80?"合格圏です":p>=60?"合格ライン付近":"解説を読み直して再挑戦";
+  $("rsub").textContent=`${n}問中${c}問正解（${run.label}）`;
+  $("rweak").style.display=c<n?"":"none";
+  $("rlist").innerHTML=run.list.map((q,i)=>`<li><span class="${run.res[i]?"o":"x"}">${run.res[i]?"○":"×"}</span><span>${esc(q[2])}<small>${esc(q[3][0])}${GEO[q[0]]?` ・ <a class="globe" style="margin:0;padding:0" href="./#site-${GEO[q[0]]}">地図</a>`:""}</small></span></li>`).join("");
+  show("result");
+}
+
+document.addEventListener("click",e=>{
+  const m=e.target.closest("[data-mode]");if(m)return start(m.dataset.mode);
+  const s=e.target.closest("[data-sec]");if(s)return start("sec",s.dataset.sec);
+  const o=e.target.closest(".opt");if(o)return answer(+o.dataset.k);
+});
+$("next").onclick=next;
+$("back").onclick=renderHome;$("home2").onclick=renderHome;
+$("again").onclick=()=>start(run.mode==="retry"?"rand":run.mode,run.sec);
+$("rweak").onclick=()=>start("retry");
+let armed=false;
+$("reset").onclick=()=>{if(!armed){armed=true;$("reset").textContent="もう一度押すとリセットします";setTimeout(()=>{armed=false;$("reset").textContent="記録をリセット"},4000);return}st={};save();armed=false;$("reset").textContent="記録をリセット";renderHome()};
+document.addEventListener("keydown",e=>{
+  if($("quiz").style.display!=="block")return;
+  if(!run.done&&e.key>="1"&&e.key<="4")answer(+e.key-1);
+  else if(run.done&&e.key==="Enter"){e.preventDefault();next()}
+});
+fetch("data/questions-2kyu.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  Q=d.questions.map(x=>{if(x.site)GEO[x.id]=x.site;return [x.id,x.sec,x.q,x.opts,x.exp]});
+  renderHome();
+}).catch(e=>{$("meta").textContent="問題を読み込めませんでした（"+e.message+"）。通信できる場所で一度開いてください";});
+}
+</script>
+<script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
+</body>
+</html>

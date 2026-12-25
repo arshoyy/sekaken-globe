@@ -45,3 +45,7 @@ python3 -m http.server 8000   # → http://localhost:8000/
 ## 検索の入口（まとめページ）と参考書リンク
 - `node tools/build-pages.mjs` が `guide/`（3級の勉強ガイド・日本の遺産・世界の遺産・基礎知識）と `sitemap.xml`・`robots.txt` を書き出す。問題やデータを変えたら実行し直す。`scripts/` に置かないのは、そこを変えるとデータ生成の Actions が動くため。
 - 参考書の案内は `data/affiliate.json`。`amazon_tag` が空なら紹介料の付かない普通のリンクで、広告表記も出ない。Amazonアソシエイトに登録したら tag を入れて実行し直すと、`rel="sponsored"` と「広告です」の表記が付く。
+
+## 2級ドリル
+- `drill2.html` が `data/questions-2kyu.json`（自作200問：基礎40・日本45・アジア/オセアニア30・ヨーロッパ40・アフリカ/中東22・南北アメリカ23）を読む。記録は localStorage の `isan2-v1`（3級とは別）。
+- 2026-12-25 に1問ずつ見直し済み。2026年登録の3件はUNESCOの決定と報道で確認。原爆ドームの問いは「被爆当時の建物名」に直した。公式の過去問ではない。
